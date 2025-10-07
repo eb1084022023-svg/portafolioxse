@@ -1,0 +1,21 @@
+    body {
+      background-color: #121212;
+      color: #f1f1f1;
+    }
+    .card {
+      background-color: #1e1e1e;
+      border: none;
+    }
+    .card img {
+      height: 180px;
+      object-fit: cover;
+    }
+    .navbar {
+      background-color: #222 !important;
+    }
+    footer {
+      background-color: #222;
+      padding: 20px;
+      text-align: center;
+      margin-top: 40px;
+    }
